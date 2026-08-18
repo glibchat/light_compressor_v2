@@ -13,7 +13,7 @@ Light Video Compressor Library.
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Your Company' => 'elaziz.shehadeh@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'light_compressor_v2/Sources/light_compressor_v2/**/*'
   s.dependency 'Flutter'
   s.platform = :ios, '11.0'
 
